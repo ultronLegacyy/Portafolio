@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio | Daniel Gómez</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <a class="logo" href="index.html">Daniel<span>.</span>Gaona</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="sobre-mi.html">Sobre mí</a></li>
+                <li><a href="formacion.html">Formación</a></li>
+                <li><a href="logros.html">Logros</a></li>
+                <li><a class="activo" href="portafolio.html" aria-current="page">Portafolio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <div class="titulo-seccion">
+                <p class="etiqueta">Mi trabajo</p>
+                <h1>Portafolio</h1>
+                <p class="descripcion">Proyectos académicos y personales donde aplico lo que aprendo.</p>
+            </div>
+        </section>
+
+        <section>
+            <div class="titulo-seccion">
+                <p class="etiqueta">Proyectos</p>
+                <h2>Proyecto destacado</h2>
+            </div>
+            <article class="tarjeta proyecto destacado">
+                <!-- Cambia img/proyecto.svg por una captura del sistema -->
+                <img src="img/proyecto.svg" alt="Captura del Sistema de Gestión para la Liga Municipal de Morelia" width="400" height="225" loading="lazy">
+                <div class="proyecto-texto">
+                    <h3>SGLD · Sistema de Gestión para la Liga Municipal de Fútbol</h3>
+                    <p>
+                        Sistema web para administrar la operación de la Liga Municipal de Fútbol Amateur de
+                        Morelia, A.C.: cuentas y roles, temporadas, canchas, equipos, jugadores, calendario de
+                        partidos, resultados, régimen disciplinario y portal público.
+                    </p>
+                    <ul class="chips">
+                        <li>PHP</li>
+                        <li>Laravel</li>
+                        <li>MariaDB</li>
+                        <li>Tailwind CSS</li>
+                    </ul>
+                    <details>
+                        <summary>Ver detalles</summary>
+                        <p>
+                            Proyecto académico de la materia Ingeniería de Software en el TecNM Campus Morelia.
+                            Los requisitos siguen la norma ISO/IEC/IEEE 29148 y el trabajo se organiza con Scrum.
+                            En desarrollo de octubre a diciembre de 2026.
+                        </p>
+                    </details>
+                    <p class="enlace-proyecto"><a class="boton" href="https://github.com/ultronLegacyy/Liga-Futbol">Ver repositorio</a></p>
+                </div>
+            </article>
+            <p class="acciones"><a class="boton" href="https://github.com/ultronLegacyy">Ver más en GitHub</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Carlos Daniel Gaona Gómez</p>
+        <p><a href="https://github.com/ultronLegacyy">GitHub</a></p>
+    </footer>
+</body>
+</html>

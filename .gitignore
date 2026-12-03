@@ -1,0 +1,9 @@
+# Material privado / de planeación: no se publica
+docs/
+planeacion/
+.claude/
+.impeccable/
+*.zip
+# Imágenes no usadas por el sitio
+img/foto.svg
+img/sega_*
